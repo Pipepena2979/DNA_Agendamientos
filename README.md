@@ -2,7 +2,7 @@
 Tema: **Agendamientos estudiantiles**
 
 Este repositorio contiene una propuesta de solución a la prueba técnica descrita
-(enunciado: agendamientos, consultas SQL, consumo de API y uso de Git). fileciteturn0file0
+(enunciado: agendamientos, consultas SQL, consumo de API y uso de Git).
 
 ---
 
@@ -162,3 +162,6 @@ git push origin feature/mejora-agendamientos
 
 - Desarrollado y probado pensando en **PHP 8.1+**  
   (se pueden ajustar detalles menores para versiones 7.4 si fuera necesario).
+
+## Autores
+@Andrés Felipe Peña Castro
