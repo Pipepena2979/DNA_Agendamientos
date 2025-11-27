@@ -6,6 +6,7 @@ $totalPages = $totalPages ?? 1;
 $currentPage = $currentPage ?? 1;
 $usersPaginated = $usersPaginated ?? [];
 $filter = $filter ?? '';
+
 ?>
 <!DOCTYPE html>
 <html lang="es">
