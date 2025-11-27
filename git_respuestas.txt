@@ -1,0 +1,17 @@
+PRUEBA TÉCNICA - Respuestas Git
+
+1. Comando para crear rama feature/mejora-agendamientos
+git checkout -b feature/mejora-agendamientos
+
+2. Comando de commit con mensaje explicativo
+git commit -m "Implementa lógica de agendamientos y consumo de API de estudiantes"
+
+3. Comando para subir la rama
+git push origin feature/mejora-agendamientos
+
+4. Proceso para crear un Pull Request
+- Ingresar al repositorio remoto (GitHub / GitLab / Bitbucket).
+- Seleccionar la rama 'feature/mejora-agendamientos'.
+- Hacer clic en 'Compare & pull request' (o equivalente).
+- Verificar los cambios, agregar título y descripción del PR.
+- Asignar revisores si aplica y hacer clic en 'Create pull request'.
